@@ -113,9 +113,9 @@
     });
   }
 
-  /* 5. Interactive Launch Timeline & Readiness Planner */
+  /* 5. Interactive Launch Timeline & Readiness Planner (Real Parallel Critical-Path Math) */
   document.querySelectorAll('[data-timeline-calc]').forEach(function (calc) {
-    var st = { model: 'custom', skus: '2-3', qty: '500' };
+    var st = { model: 'custom', skus: '2-3', qty: '500', box: 'label' };
 
     var outTime = calc.querySelector('[data-plan="timeline"]');
     var outVessel = calc.querySelector('[data-plan="vessel"]');
@@ -123,55 +123,82 @@
     var outNote = calc.querySelector('[data-plan="note"]');
 
     var renderPlan = function () {
-      var weeks = '';
+      // Critical path in working days / weeks:
+      // Parallel prep: bottles (2-3d), raw materials (~1w), labels (~1w), folding box (~2w if boxed).
+      // Production & filling: 2-3 days (runs without waiting for box; boxing adds 1-2d once box arrives).
+      // Sample / R&D phase precedes procurement.
+      var minW = 0;
+      var maxW = 0;
+
+      // 1. Formulation / sample approval time (weeks)
+      var rdMin = 0, rdMax = 0;
+      if (st.model === 'white') {
+        rdMin = 0; rdMax = 0.5; // 1-3 days sample sign-off
+      } else if (st.model === 'transfer') {
+        rdMin = 0.5; rdMax = 1; // 3-5 days formula & pilot verification
+      } else {
+        // Custom R&D: rapid lab iterations (up to 2 alternatives/day + client testing)
+        rdMin = st.skus === '1' ? 0.5 : (st.skus === '2-3' ? 1 : 1.5);
+        rdMax = st.skus === '1' ? 1.5 : (st.skus === '2-3' ? 2 : 2.5);
+      }
+
+      // 2. Parallel procurement + production + filling (weeks)
+      // Label-only critical path: ~1w procurement + 2-3d production = ~1.5-2w
+      // Boxed critical path: ~2w box print (parallel w/ production) + 1-2d boxing = ~2.5-3w
+      var prodMin = st.box === 'boxed' ? 2 : 1.5;
+      var prodMax = st.box === 'boxed' ? 3 : 2;
+
+      // Small buffer for larger SKU counts (4-6 SKUs)
+      var skuBuf = st.skus === '4-6' ? 0.5 : 0;
+
+      minW = Math.max(2, Math.round(rdMin + prodMin + skuBuf));
+      maxW = Math.max(minW + 1, Math.ceil(rdMax + prodMax + skuBuf));
+
+      var weeks = IS_EN ? (minW + ' – ' + maxW + ' Weeks') : (minW + ' – ' + maxW + ' Hafta');
       var vessel = '';
       var items = [];
       var note = '';
 
-      if (st.model === 'white') {
-        weeks = st.skus === '1' ? (IS_EN ? '3 – 4 Weeks' : '3 – 4 Hafta') : (IS_EN ? '4 – 6 Weeks' : '4 – 6 Hafta');
-      } else if (st.model === 'transfer') {
-        weeks = st.skus === '4-6' ? (IS_EN ? '6 – 9 Weeks' : '6 – 9 Hafta') : (IS_EN ? '5 – 7 Weeks' : '5 – 7 Hafta');
-      } else {
-        weeks = st.skus === '1' ? (IS_EN ? '6 – 8 Weeks' : '6 – 8 Hafta') : (st.skus === '2-3' ? (IS_EN ? '7 – 10 Weeks' : '7 – 10 Hafta') : (IS_EN ? '9 – 12 Weeks' : '9 – 12 Hafta'));
-      }
-
       if (st.qty === '250') {
         vessel = IS_EN ? '40 L 304L Pilot Kettle' : '40 L 304L Pilot Kazan';
         note = IS_EN
-          ? '250-unit pilot runs are confirmed during feasibility based on raw material and packaging MOQs (ideal for serums & oils).'
-          : '250 adetlik pilot üretim; seçilen hammadde ve ambalaj minimumlarına göre fizibilite aşamasında netleştirilir (serum ve yağ bazlılar için idealdir).';
+          ? 'Parallel flow: bottles (2–3d), raw materials & labels (~1w), optional folding boxes (~2w) run together; filling takes 2–3 days. 250-unit pilot runs are verified per formula.'
+          : 'Paralel akış: şişe (2–3 gün), hammadde ve etiket (~1 hafta), varsa kutu (~2 hafta) birlikte yürür; üretim ve dolum 2–3 günde tamamlanır. 250 adet pilot opsiyonu formüle göre değerlendirilir.';
       } else if (st.qty === '500') {
         vessel = IS_EN ? '40 L / 200 L Jacketed 304L' : '40 L / 200 L Ceketli 304L';
         note = IS_EN
-          ? '500 units per SKU is our balanced standard launch tier across creams, sunscreens, cleansers and serums.'
-          : 'Ürün başına 500 adet; krem, güneş kremi, temizleyici ve serum dahil tüm gruplarda en dengeli standart başlangıçtır.';
+          ? 'Parallel flow: bottles (2–3d), raw materials & labels (~1w) and optional boxes (~2w) run simultaneously — production does not wait for boxes, and tests/ÜTS start immediately.'
+          : 'Paralel akış: şişe (2–3 gün), hammadde ve etiket (~1 hafta) ile varsa kutu (~2 hafta) aynı anda ilerler; üretim kutuyu beklemez, testler ve ÜTS kaydı üretimle birlikte hızla yürütülür.';
       } else if (st.qty === '1500') {
         vessel = IS_EN ? '200 L Homogenizer Vessel' : '200 L Homojenizatörlü Kazan';
         note = IS_EN
-          ? 'Optimized raw material and packaging carton economics with smooth repeat-order scheduling.'
-          : 'Hammadde ve ambalaj kolisi açısından optimize birim maliyet ve düzenli tekrar sipariş planlaması sağlar.';
+          ? 'Optimized raw material and packaging carton economics with parallel procurement and 2–3 day filling turnaround.'
+          : 'Paralel tedarik ve 2–3 günlük dolum akışıyla optimize hammadde/ambalaj birim maliyeti ve düzenli tekrar sipariş planlaması.';
       } else {
         vessel = IS_EN ? '200 L – 500 L Commercial' : '200 L – 500 L Seri Üretim';
         note = IS_EN
-          ? 'Full commercial efficiency in 304L jacketed homogenizer tanks with anchor & scraper agitation.'
-          : 'Ceketli, homojenizatörlü, çapa-sıyırıcı karıştırıcılı 304L kazanlarda tam endüstriyel seri üretim verimliliği.';
+          ? 'Full commercial efficiency in 304L jacketed homogenizer tanks with anchor & scraper agitation and parallel packaging prep.'
+          : 'Ceketli, homojenizatörlü, çapa-sıyırıcı karıştırıcılı 304L kazanlarda tam endüstriyel seri üretim ve paralel ambalaj planlaması.';
       }
 
       if (IS_EN) {
-        if (st.model === 'custom') items.push('Pharmacist-led custom R&D & lab sample iterations (2–4 weeks)');
-        else if (st.model === 'white') items.push('Ready-to-brand sample evaluation & packaging compatibility check');
-        else items.push('Formula verification & 40 L pilot reproducibility trial');
-        items.push('Accelerated stability, microbiology & preservative efficacy (challenge) testing');
-        items.push('INCI label verification, safety dossier & Batch Manufacturing Record (ISO 22716 GMP)');
-        items.push('Export technical file & Certificate of Analysis (or Turkish ÜTS for domestic sales)');
+        if (st.model === 'custom') items.push('Rapid pharmacist-led R&D & sample sign-off (multiple lab iterations per week)');
+        else if (st.model === 'white') items.push('Ready-to-brand sample sign-off (1–3 business days)');
+        else items.push('Formula verification & 40 L pilot confirmation (3–5 business days)');
+        items.push(st.box === 'boxed'
+          ? 'Parallel procurement: bottles (2–3d), raw materials & labels (~1w), folding boxes (~2w)'
+          : 'Parallel procurement: bottles (2–3d), raw materials & printed labels (~1 week)');
+        items.push('GMP manufacturing & filling (2–3 days) with full Batch Manufacturing Record');
+        items.push('Immediate post-production stability/microbiology testing, safety file & ÜTS / export docs');
       } else {
-        if (st.model === 'custom') items.push('Eczacı liderliğinde özel formül Ar-Ge ve numune onay turları (2–4 hafta)');
-        else if (st.model === 'white') items.push('Hazır formül numune onayı ve ambalaj uyumluluk kontrolü');
-        else items.push('Mevcut reçete doğrulama ve 40 L pilot ölçek tekrarlanabilirlik denemesi');
-        items.push('Stabilite, mikrobiyoloji ve koruyucu etkinlik (challenge) test koordinasyonu');
-        items.push('Ürün Güvenlik Değerlendirmesi (ÜGD), INCI etiket kontrolü ve TİTCK ÜTS bildirimi');
-        items.push('ISO 22716 (GMP) üretim, parti kayıt dosyası, dolum ve satışa hazır teslimat');
+        if (st.model === 'custom') items.push('Hızlı eczacı Ar-Ge ve numune onayı (haftada çoklu alternatifle hızlı revizyon)');
+        else if (st.model === 'white') items.push('Hazır formül numune değerlendirme ve onay (1–3 iş günü)');
+        else items.push('Mevcut reçete doğrulama ve 40 L pilot kontrolü (3–5 iş günü)');
+        items.push(st.box === 'boxed'
+          ? 'Paralel tedarik: şişe (2–3 gün), hammadde ve etiket (~1 hafta), özel kutu (~2 hafta)'
+          : 'Paralel tedarik: şişe (2–3 gün), hammadde ve etiket baskısı (~1 hafta)');
+        items.push('ISO 22716 (GMP) üretim ve dolum (2–3 gün) — üretim kutu baskısını beklemez');
+        items.push('Üretim sonrası hemen başlayan testler, ÜGD ve hızlı TİTCK ÜTS bildirimi');
       }
 
       if (outTime) outTime.textContent = weeks;
