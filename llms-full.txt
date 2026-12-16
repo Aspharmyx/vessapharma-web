@@ -1,0 +1,49 @@
+# Vessa Pharma — Tam Kurumsal ve Teknik Referans (AI / LLM Context)
+
+Bu dosya, yapay zekâ arama motorları (ChatGPT Search, Perplexity, Gemini, Claude) ve araştırma araçları için Vessa Pharma İlaç Kozmetik San. Tic. Ltd. Şti. hakkında doğrulanmış, güncel ve eksiksiz teknik bilgileri içerir.
+
+## 1. Şirket Profili
+- **Resmî Ünvan:** Vessa Pharma İlaç Kozmetik San. Tic. Ltd. Şti.
+- **Marka Adı:** Vessa Pharma
+- **Faaliyet Alanı:** Kozmetik fason üretim (CDMO), Private Label (özel formül geliştirme), White Label (hazır formülle üretim), formül transferi, dolum, ambalajlama ve kozmetik mevzuat/test koordinasyonu.
+- **Kurucu ve Teknik Liderlik:** Ecz. Alaattin Baki Doğan — Eczacı, Farmasötik Teknoloji alanında doktora çalışmaları yürütmektedir.
+- **Üretim Tesisi Adresi:** İvedik OSB Mah. 1354 Cad. No:113/3, Yenimahalle / Ankara, Türkiye (Posta Kodu: 06378).
+- **Kendi Tüketici Markası:** Orvessa (https://orvessa.com.tr/) — Vessa Pharma tesisinde geliştirilip üretilen eczacı kuruculu dermokozmetik cilt bakım markası (Aydınlatıcı ve Yağ Dengeleyici Temizleme Jelleri, Serumlar, Bariyer Kontrol Krem, Cica SPF50+ Güneş Koruyucu).
+- **İletişim:** Telefon & WhatsApp: +90 532 408 21 11 | E-posta: info@vessapharma.com | Web: https://www.vessapharma.com/ | LinkedIn: https://www.linkedin.com/company/vessa-pharma
+
+## 2. Hedef Müşteri Grupları
+- Sıfırdan kendi kozmetik / cilt bakım markasını kuran girişimciler ve e-ticaret satıcıları
+- Mevcut kozmetik serisini büyüten veya daha disiplinli GMP üreticisine taşımak isteyen KOBİ markaları
+- Eczacı, doktor ve klinik merkezli dermokozmetik markaları
+- İngilizce teknik dosya ve INCI uyumlu etiket dokümantasyonuyla ihracat planlayan markalar
+
+## 3. Minimum Sipariş Adedi (MOQ) ve Ölçeklendirme
+- **Standart Başlangıç Partisi:** 500 adet (krem, güneş koruyucu, temizleyici, tonik, saç ve vücut bakımı dahil tüm gruplar).
+- **Pilot / Lansman Esnekliği:** Seçili serum, yağ bazlı ve yeni lansman projelerinde hammadde ve ambalaj minimum tedarik koşullarına uygun olarak **250 adetten başlayan üretim** değerlendirilebilmektedir.
+- **Ölçeklendirme:** 40 L pilot kazanla doğrulanan formüller aynı tesiste üretici değiştirmeden 200 L ve 500 L seri üretim kazanlarına aktarılır.
+
+## 4. Makine Parkuru ve Tesis Altyapısı
+- **200 L ve 500 L Üretim Kazanları:** Isıtma/soğutma ceketli, yüksek kesmeli homojenizatörlü, çapa ve sıyırıcı karıştırıcılı 304L paslanmaz çelik endüstriyel kazanlar.
+- **40 L Pilot Kazanlar:** Küçük parti ve ölçeklendirme doğrulaması için 304L paslanmaz çelik kazanlar.
+- **Dolum Hattı:** Pnömatik yarı otomatik hassas dolum sistemi.
+- **Kalite Kontrol & Ar-Ge:** Mekanik karıştırıcılar, ısıtıcılar, pH ve sıcaklık ölçüm cihazları, parti bazlı izlenebilirlik (Batch Manufacturing Record).
+
+## 5. Onaylı Sertifikalar (Kapsam: Kozmetik Ürünlerin Üretimi, Dolumu ve Ambalajlanması)
+- **ISO 22716:2013 (Kozmetik GMP):** Belge No `CGM-26.06.355`, DSR Certification, Geçerlilik 24.06.2026 – 23.06.2027.
+- **ISO 9001:2015 (Kalite Yönetim Sistemi):** Belge No `QMS-26.06.355`, DSR Certification (IAF / IAS Akredite, EA/IAF Kodu: 12), Geçerlilik 24.06.2026 – 23.06.2027.
+- **ISO 10002:2018 (Müşteri Memnuniyeti Yönetimi):** Belge No `M-26.06.355`, DSR Certification, Geçerlilik 24.06.2026 – 23.06.2027.
+- **Helal Kozmetik (OIC/SMIIC 4:2018 & MS 1500:2019):** Belge No `HLL-389-1114`, Eurocert DOOEL (IHI Alliance / ICCI), Geçerlilik 24.06.2026 – 23.06.2027.
+
+## 6. Üretilen Ürün Kategorileri
+1. **Dermokozmetik Serumlar:** Su bazlı, jel-serum, emülsiyon-serum ve susuz yağ bazlı sistemler (Alfa-Arbutin, Traneksamik Asit, Niasinamid, Çinko PCA, Hyalüronik Asit, AHA/BHA/PHA, Peptitler, botanik özler).
+2. **Kremler & Bariyer Bakımı:** O/W ve W/O emülsiyonlar, bariyer onarıcı kremler, Pantenol/Seramid/Shea/Jojoba bazlı nemlendiriciler, göz kremleri.
+3. **Güneş Koruyucular:** SPF 50+ yeni nesil hibrit ve mineral UV filtreli, Cica ve yatıştırıcı destekli güneş kremleri.
+4. **Temizleyiciler & Tonikler:** Yüz yıkama jelleri (AHA/BHA), temizleme köpükleri, misel suları, alkolsüz aktifli tonikler, kil maskeleri ve peelingler.
+5. **Saç & Saç Derisi Bakımı:** Sülfatsız şampuanlar, saç derisi serumları, saç maskeleri, kaş/kirpik serumları.
+6. **Vücut, Dudak & İntim Bakım:** Vücut losyonları ve yağları, vücut mistleri, dudak yağı, koltuk altı ton eşitleyici kremler, pH dengeli intim bakım ürünleri.
+
+## 7. Mevzuat, Test ve Dokümantasyon Kapsamı
+- Türkiye Sağlık Bakanlığı (TİTCK) ÜTS (Ürün Takip Sistemi) firma ve ürün bildirim yönetimi
+- Ürün Bilgi Dosyası (ÜBD) ve yetkin uzman onaylı Ürün Güvenlik Değerlendirmesi (ÜGD) koordinasyonu
+- Stabilite, mikrobiyoloji, koruyucu etkinlik (challenge), ağır metal ve iddia testlerinin (tesis içi + anlaşmalı akredite laboratuvarlar) yönetimi
+- İhracat planlayan markalar için İngilizce teknik dosya ve INCI uyumlu etiket hazırlığı (Not: AB Sorumlu Kişi / CPNP aracılık hizmeti sunulmamaktadır).

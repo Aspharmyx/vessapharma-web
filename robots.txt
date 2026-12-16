@@ -1,4 +1,21 @@
 User-agent: *
 Allow: /
 
+# AI search & assistant crawlers explicitly welcomed for AI-SEO (GEO/AEO)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
 Sitemap: https://www.vessapharma.com/sitemap.xml
+# AI-readable company summary: https://www.vessapharma.com/llms.txt
