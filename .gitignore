@@ -1,0 +1,7 @@
+# macOS / editor noise
+.DS_Store
+*.swp
+.vscode/
+.idea/
+
+# keep source photos? no — they live here on purpose for re-exports
