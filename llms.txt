@@ -2,13 +2,14 @@
 
 > Vessa Pharma İlaç Kozmetik San. Tic. Ltd. Şti. is a pharmacist-founded cosmetic contract manufacturer (CDMO) in Ankara, Türkiye (İvedik OSB), certified to ISO 22716:2013 (Cosmetic GMP), ISO 9001:2015, ISO 10002:2018, and OIC/SMIIC 4:2018 Halal Cosmetics.
 
-## Core Facts (Verified)
+## Core Verified Facts
 - **Legal Entity:** Vessa Pharma İlaç Kozmetik San. Tic. Ltd. Şti.
 - **Location:** İvedik OSB Mah. 1354 Cad. No:113/3, Yenimahalle / Ankara, Türkiye
 - **Founder:** Pharm. Alaattin Baki Doğan (Pharmacist, PhD candidate in Pharmaceutical Technology)
 - **Own Dermocosmetic Brand:** Orvessa (https://orvessa.com.tr/)
 - **MOQ:** Standard 500 units per SKU; flexible 250-unit pilot batches evaluated for selected serums, oil-based formulas and launches based on raw material/packaging MOQs.
-- **Equipment:** 200 L & 500 L jacketed 304L stainless steel vessels with homogenizers, anchor & scraper agitators; 40 L stainless pilot kettles; pneumatic semi-automatic filling line.
+- **Lead Times:** White Label 2–4 weeks · Custom Formulation R&D 3–9 weeks (by SKU count) · Formula Tech Transfer 3–8 weeks.
+- **Equipment:** Heating/cooling jacketed stainless steel vessels with high-shear homogenizers, anchor & wall-scraper agitators (pilot to 200 L & 500 L commercial scale) + pneumatic semi-automatic filling line.
 - **Certifications (Scope: Manufacturing, Filling and Packaging of Cosmetic Products):**
   - ISO 22716:2013 Cosmetic GMP (Cert No: CGM-26.06.355 — DSR Certification)
   - ISO 9001:2015 Quality Management (Cert No: QMS-26.06.355 — DSR / IAF / IAS)
@@ -16,26 +17,29 @@
   - OIC/SMIIC 4:2018 & MS 1500:2019 Halal Cosmetics (Cert No: HLL-389-1114 — Eurocert / IHI Alliance)
 - **Contact:** +90 532 408 21 11 | info@vessapharma.com | https://www.vessapharma.com/
 
-## English Pages (`/en/`)
-- [English Home](https://www.vessapharma.com/en/): Overview, CDMO models, product categories, Orvessa brand proof, certifications, FAQ & quote planner.
-- [Services](https://www.vessapharma.com/en/services/): Custom R&D / Private Label, White Label, Tech Transfer, stability testing, export files & MOQ tiers.
-- [Product Categories](https://www.vessapharma.com/en/product-categories/): Dermocosmetic serums, barrier creams, SPF50+ sunscreens, cleansers, toners, hair, body & intimate care.
-- [Quality & Facility](https://www.vessapharma.com/en/quality-and-facility/): 40 L / 200 L / 500 L 304L jacketed homogenizer vessels, 4 verified certificates & real Ankara plant photography.
-- [About & Founder](https://www.vessapharma.com/en/about/): Pharm. Alaattin Baki Doğan, scientific principles & global raw material network.
-- [Contact & Quote](https://www.vessapharma.com/en/contact/): Interactive WhatsApp/Email quote planner & Ankara location.
-- [Guides Hub](https://www.vessapharma.com/en/guides/):
-  - [How to Launch a Skincare Brand](https://www.vessapharma.com/en/guides/launch-a-skincare-brand/)
-  - [Low MOQ Cosmetic Manufacturing (250–500 Units)](https://www.vessapharma.com/en/guides/low-moq-cosmetic-manufacturing/)
-  - [ISO 22716 GMP, Stability & Export Documentation](https://www.vessapharma.com/en/guides/cosmetic-gmp-stability-and-export-documentation/)
+## Commercial Specialty Pages (English `/en/`)
+- [Serum Contract Manufacturing](https://www.vessapharma.com/en/serum-contract-manufacturing/): Aqueous, gel, emulsion & anhydrous serums (Alpha-Arbutin, Tranexamic Acid, Niacinamide, Zinc PCA, HA, Peptides), 250–500 MOQ.
+- [SPF 50+ Sunscreen Contract Manufacturing](https://www.vessapharma.com/en/sunscreen-contract-manufacturing/): Next-gen hybrid & mineral UV sunscreens with Cica/Niacinamide, zero white cast, SPF test coordination.
+- [Cream & Moisturizer Manufacturing](https://www.vessapharma.com/en/cream-contract-manufacturing/): Barrier creams, eye creams, oil-free gel-creams & lotions in homogenized emulsions.
+- [Halal Cosmetic Manufacturing (OIC/SMIIC 4)](https://www.vessapharma.com/en/halal-cosmetic-manufacturing/): Verified OIC/SMIIC 4:2018 & MS 1500:2019 Halal GMP production for domestic & Gulf/MENA/global export.
+- [Cosmetic Manufacturing in Türkiye](https://www.vessapharma.com/en/cosmetic-manufacturing-turkey/): Nearshore Ankara GMP CDMO with low MOQs and English export files.
 
-## Türkçe Sayfalar (`/`)
-- [Ana Sayfa](https://www.vessapharma.com/)
-- [Hizmetler](https://www.vessapharma.com/hizmetler/)
-- [Ürün Grupları](https://www.vessapharma.com/urun-gruplari/)
-- [Kalite & Tesis](https://www.vessapharma.com/kalite-ve-tesis/)
-- [Hakkımızda](https://www.vessapharma.com/hakkimizda/)
-- [İletişim & Teklif Al](https://www.vessapharma.com/iletisim/)
-- [Rehberler](https://www.vessapharma.com/rehber/):
-  - [Sıfırdan Kendi Kozmetik Markanızı Kurmak](https://www.vessapharma.com/rehber/kendi-kozmetik-markani-kurmak/)
-  - [Düşük Adetli Kozmetik Fason Üretim (250–500 Adet)](https://www.vessapharma.com/rehber/dusuk-adetli-kozmetik-fason-uretim/)
-  - [ÜTS Kaydı, Güvenlik Değerlendirmesi (ÜGD) ve Stabilite Testleri](https://www.vessapharma.com/rehber/kozmetik-uts-kaydi-ve-guvenlik-degerlendirmesi/)
+## Core Pages & Guides (English `/en/`)
+- [English Home](https://www.vessapharma.com/en/)
+- [Services](https://www.vessapharma.com/en/services/)
+- [Product Categories](https://www.vessapharma.com/en/product-categories/)
+- [Quality & Facility](https://www.vessapharma.com/en/quality-and-facility/)
+- [About & Founder](https://www.vessapharma.com/en/about/)
+- [Contact & Quote](https://www.vessapharma.com/en/contact/)
+- [Guides Hub](https://www.vessapharma.com/en/guides/) · [Launch a Skincare Brand](https://www.vessapharma.com/en/guides/launch-a-skincare-brand/) · [Low MOQ Guide](https://www.vessapharma.com/en/guides/low-moq-cosmetic-manufacturing/) · [GMP & Export Files](https://www.vessapharma.com/en/guides/cosmetic-gmp-stability-and-export-documentation/)
+
+## Ticari Uzmanlık Sayfaları (Türkçe `/`)
+- [Fason Serum Üretimi](https://www.vessapharma.com/fason-serum-uretimi/)
+- [Fason Güneş Kremi Üretimi (SPF 50+)](https://www.vessapharma.com/fason-gunes-kremi-uretimi/)
+- [Fason Krem Üretimi](https://www.vessapharma.com/fason-krem-uretimi/)
+- [Helal Kozmetik Fason Üretim (OIC/SMIIC 4)](https://www.vessapharma.com/helal-kozmetik-fason-uretim/)
+- [Ankara Kozmetik Fason Üretim (İvedik OSB)](https://www.vessapharma.com/ankara-kozmetik-fason-uretim/)
+
+## Kurumsal Sayfalar & Rehberler (Türkçe `/`)
+- [Ana Sayfa](https://www.vessapharma.com/) · [Hizmetler](https://www.vessapharma.com/hizmetler/) · [Ürün Grupları](https://www.vessapharma.com/urun-gruplari/) · [Kalite & Tesis](https://www.vessapharma.com/kalite-ve-tesis/) · [Hakkımızda](https://www.vessapharma.com/hakkimizda/) · [İletişim](https://www.vessapharma.com/iletisim/)
+- [Rehberler](https://www.vessapharma.com/rehber/) · [Kendi Markanı Kurmak](https://www.vessapharma.com/rehber/kendi-kozmetik-markani-kurmak/) · [Düşük Adetli Üretim](https://www.vessapharma.com/rehber/dusuk-adetli-kozmetik-fason-uretim/) · [ÜTS & ÜGD Rehberi](https://www.vessapharma.com/rehber/kozmetik-uts-kaydi-ve-guvenlik-degerlendirmesi/)

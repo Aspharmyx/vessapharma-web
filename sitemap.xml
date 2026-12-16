@@ -5,7 +5,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.vessapharma.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.vessapharma.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vessapharma.com/"/>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -13,7 +13,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.vessapharma.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.vessapharma.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vessapharma.com/"/>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -21,7 +21,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.vessapharma.com/hizmetler/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.vessapharma.com/en/services/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vessapharma.com/hizmetler/"/>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
@@ -29,7 +29,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.vessapharma.com/hizmetler/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.vessapharma.com/en/services/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vessapharma.com/hizmetler/"/>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
@@ -37,7 +37,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.vessapharma.com/urun-gruplari/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.vessapharma.com/en/product-categories/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vessapharma.com/urun-gruplari/"/>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
@@ -45,7 +45,87 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.vessapharma.com/urun-gruplari/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.vessapharma.com/en/product-categories/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vessapharma.com/urun-gruplari/"/>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.vessapharma.com/fason-serum-uretimi/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.vessapharma.com/fason-serum-uretimi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.vessapharma.com/en/serum-contract-manufacturing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vessapharma.com/fason-serum-uretimi/"/>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.vessapharma.com/en/serum-contract-manufacturing/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.vessapharma.com/fason-serum-uretimi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.vessapharma.com/en/serum-contract-manufacturing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vessapharma.com/fason-serum-uretimi/"/>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.vessapharma.com/fason-gunes-kremi-uretimi/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.vessapharma.com/fason-gunes-kremi-uretimi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.vessapharma.com/en/sunscreen-contract-manufacturing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vessapharma.com/fason-gunes-kremi-uretimi/"/>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.vessapharma.com/en/sunscreen-contract-manufacturing/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.vessapharma.com/fason-gunes-kremi-uretimi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.vessapharma.com/en/sunscreen-contract-manufacturing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vessapharma.com/fason-gunes-kremi-uretimi/"/>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.vessapharma.com/fason-krem-uretimi/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.vessapharma.com/fason-krem-uretimi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.vessapharma.com/en/cream-contract-manufacturing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vessapharma.com/fason-krem-uretimi/"/>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.vessapharma.com/en/cream-contract-manufacturing/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.vessapharma.com/fason-krem-uretimi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.vessapharma.com/en/cream-contract-manufacturing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vessapharma.com/fason-krem-uretimi/"/>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.vessapharma.com/helal-kozmetik-fason-uretim/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.vessapharma.com/helal-kozmetik-fason-uretim/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.vessapharma.com/en/halal-cosmetic-manufacturing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vessapharma.com/helal-kozmetik-fason-uretim/"/>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.vessapharma.com/en/halal-cosmetic-manufacturing/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.vessapharma.com/helal-kozmetik-fason-uretim/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.vessapharma.com/en/halal-cosmetic-manufacturing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vessapharma.com/helal-kozmetik-fason-uretim/"/>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.vessapharma.com/ankara-kozmetik-fason-uretim/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.vessapharma.com/ankara-kozmetik-fason-uretim/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.vessapharma.com/en/cosmetic-manufacturing-turkey/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vessapharma.com/ankara-kozmetik-fason-uretim/"/>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.vessapharma.com/en/cosmetic-manufacturing-turkey/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.vessapharma.com/ankara-kozmetik-fason-uretim/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.vessapharma.com/en/cosmetic-manufacturing-turkey/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vessapharma.com/ankara-kozmetik-fason-uretim/"/>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
@@ -53,7 +133,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.vessapharma.com/kalite-ve-tesis/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.vessapharma.com/en/quality-and-facility/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vessapharma.com/kalite-ve-tesis/"/>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
@@ -61,7 +141,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.vessapharma.com/kalite-ve-tesis/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.vessapharma.com/en/quality-and-facility/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vessapharma.com/kalite-ve-tesis/"/>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
@@ -69,23 +149,23 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.vessapharma.com/hakkimizda/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.vessapharma.com/en/about/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vessapharma.com/hakkimizda/"/>
-    <lastmod>2026-12-16</lastmod>
-    <priority>0.9</priority>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.vessapharma.com/en/about/</loc>
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.vessapharma.com/hakkimizda/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.vessapharma.com/en/about/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vessapharma.com/hakkimizda/"/>
-    <lastmod>2026-12-16</lastmod>
-    <priority>0.9</priority>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.vessapharma.com/iletisim/</loc>
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.vessapharma.com/iletisim/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.vessapharma.com/en/contact/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vessapharma.com/iletisim/"/>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
@@ -93,7 +173,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.vessapharma.com/iletisim/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.vessapharma.com/en/contact/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vessapharma.com/iletisim/"/>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
@@ -101,7 +181,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.vessapharma.com/rehber/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.vessapharma.com/en/guides/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vessapharma.com/rehber/"/>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -109,7 +189,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.vessapharma.com/rehber/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.vessapharma.com/en/guides/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vessapharma.com/rehber/"/>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -117,7 +197,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.vessapharma.com/rehber/kendi-kozmetik-markani-kurmak/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.vessapharma.com/en/guides/launch-a-skincare-brand/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vessapharma.com/rehber/kendi-kozmetik-markani-kurmak/"/>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -125,7 +205,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.vessapharma.com/rehber/kendi-kozmetik-markani-kurmak/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.vessapharma.com/en/guides/launch-a-skincare-brand/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vessapharma.com/rehber/kendi-kozmetik-markani-kurmak/"/>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -133,7 +213,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.vessapharma.com/rehber/dusuk-adetli-kozmetik-fason-uretim/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.vessapharma.com/en/guides/low-moq-cosmetic-manufacturing/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vessapharma.com/rehber/dusuk-adetli-kozmetik-fason-uretim/"/>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -141,7 +221,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.vessapharma.com/rehber/dusuk-adetli-kozmetik-fason-uretim/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.vessapharma.com/en/guides/low-moq-cosmetic-manufacturing/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vessapharma.com/rehber/dusuk-adetli-kozmetik-fason-uretim/"/>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -149,7 +229,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.vessapharma.com/rehber/kozmetik-uts-kaydi-ve-guvenlik-degerlendirmesi/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.vessapharma.com/en/guides/cosmetic-gmp-stability-and-export-documentation/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vessapharma.com/rehber/kozmetik-uts-kaydi-ve-guvenlik-degerlendirmesi/"/>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -157,7 +237,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.vessapharma.com/rehber/kozmetik-uts-kaydi-ve-guvenlik-degerlendirmesi/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.vessapharma.com/en/guides/cosmetic-gmp-stability-and-export-documentation/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vessapharma.com/rehber/kozmetik-uts-kaydi-ve-guvenlik-degerlendirmesi/"/>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.8</priority>
   </url>
 </urlset>
