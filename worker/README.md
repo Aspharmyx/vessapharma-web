@@ -12,8 +12,12 @@ Sitedeki teklif formu (`POST /api/quote`) bu Worker aktif edildiğinde kullanıc
 3. **Email Routing bağlantısı (`SEND_EMAIL`) ekleyin:**
    - Worker sayfasında **Settings** → **Bindings** → **Add** → **Send Email**:
      - Variable name: `SEND_EMAIL`
-     - Destination address: `info@vessapharma.com` *(veya Email Routing'de onaylı hedef mailiniz)*
-   - *(Opsiyonel)* **Variables and Secrets** altına `FROM_EMAIL` = `noreply@vessapharma.com` ve `TO_EMAIL` = `info@vessapharma.com` ekleyin (eklemezseniz varsayılan olarak bunlar kullanılır).
+     - Destination address: **Email Routing'de doğrulanmış hedef adresiniz** (ör. `a.baki_2002@hotmail.com`).
+       ⚠️ Buraya `info@vessapharma.com` yazılamaz — Cloudflare `send_email` binding'i yalnızca **verified destination** adreslere gönderir; alias'a mail atılırsa `email to info@vessapharma.com not allowed` hatası verir (`502`).
+   - **Variables and Secrets** altına şunları ekleyin:
+     - `FROM_EMAIL` = `noreply@vessapharma.com`
+     - `TO_EMAIL` = `info@vessapharma.com` (e-postanın görünen *To:* başlığı)
+     - `DEST_EMAIL` = `a.baki_2002@hotmail.com` (zarf alıcısı; `SEND_EMAIL` binding'indeki doğrulanmış adresle aynı)
 4. **Route (URL) bağlayın:**
    - Cloudflare → `vessapharma.com` → **Workers Routes** → **Add route**:
      - Route: `www.vessapharma.com/api/quote`

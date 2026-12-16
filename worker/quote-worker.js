@@ -81,6 +81,7 @@ export default {
 
     const fromAddr = env.FROM_EMAIL || "noreply@vessapharma.com";
     const toAddr = env.TO_EMAIL || "info@vessapharma.com";
+    const envelopeTo = env.DEST_EMAIL || toAddr;
     const isEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contact);
 
     const subject = `[Vessa Pharma Teklif · ${lang.toUpperCase()}] ${name} — ${quantity}`;
@@ -107,10 +108,11 @@ export default {
         subject,
         body,
       });
-      const msg = new EmailMessage(fromAddr, toAddr, rawMime);
+      const msg = new EmailMessage(fromAddr, envelopeTo, rawMime);
       await env.SEND_EMAIL.send(msg);
       return Response.json({ ok: true }, { status: 200, headers: corsHeaders });
     } catch (err) {
+      console.error("send_email failed:", err && (err.message || String(err)));
       return Response.json(
         { ok: false, error: "Email delivery failed" },
         { status: 502, headers: corsHeaders }

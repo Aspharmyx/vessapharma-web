@@ -2,14 +2,18 @@ name = "vessa-quote-worker"
 main = "quote-worker.js"
 compatibility_date = "2026-12-01"
 
-# Cloudflare Email Routing binding (alıcı adres Cloudflare'de doğrulanmış olmalı)
+# Cloudflare Email Routing binding.
+# NOTE: `destination_address` must be a *verified destination* (Email Routing ->
+# Destination addresses), NOT an alias such as info@vessapharma.com — the binding
+# rejects mail to the alias. The visible To: header is still TO_EMAIL below.
 [[send_email]]
 name = "SEND_EMAIL"
-destination_address = "info@vessapharma.com"
+destination_address = "a.baki_2002@hotmail.com"
 
 [vars]
 FROM_EMAIL = "noreply@vessapharma.com"
-TO_EMAIL = "info@vessapharma.com"
+TO_EMAIL = "info@vessapharma.com"          # shown in the email's To: header
+DEST_EMAIL = "a.baki_2002@hotmail.com"     # envelope recipient (verified destination)
 
-# Route: Cloudflare Dashboard -> Workers Routes'tan şu yolu bağlayın:
+# Route: Cloudflare Dashboard -> Workers Routes:
 # https://www.vessapharma.com/api/quote
