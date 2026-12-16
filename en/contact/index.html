@@ -128,7 +128,7 @@
           <div><label class="field-label" for="ec-name">Name / Brand</label><input class="input" id="ec-name" name="name" type="text" placeholder="e.g. Emma Clarke / Lumina Skin" autocomplete="name"></div>
           <div><label class="field-label" for="ec-contact">Email or Phone / WhatsApp</label><input class="input" id="ec-contact" name="contact" type="text" placeholder="name@brand.com or +44 ..."></div>
         </div>
-        <div class="field-group" style="margin-bottom:0;"><label class="field-label" for="ec-notes">Project notes <span class="field-hint">(optional)</span></label><textarea class="textarea" id="ec-notes" name="notes" placeholder="Target market, desired actives, reference products or target launch window."></textarea></div>
+        <div class="field-group" style="margin-bottom:0;"><label class="field-label" for="ec-notes">Project notes <span class="field-hint">(optional)</span></label><textarea class="textarea" id="ec-notes" name="notes" placeholder="Target market, desired actives, reference products or target launch window."></textarea><input class="hp-field" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"></div>
       </div>
 
       <aside class="quote-summary-side" aria-label="Live project summary">
@@ -144,8 +144,9 @@
           </div>
           <div class="quote-actions" style="margin-top:20px;">
             <button type="button" class="btn btn-teal btn-lg" data-action="whatsapp">Send Summary via WhatsApp</button>
-            <button type="button" class="btn btn-primary" data-action="email">Send via Email (info@vessapharma.com)</button>
+            <button type="button" class="btn btn-primary" data-action="email">Submit Directly (info@vessapharma.com)</button>
             <button type="button" class="btn btn-secondary btn-sm" data-action="copy">Copy Summary to Clipboard</button>
+            <div class="form-feedback" data-form-feedback role="status" aria-live="polite"></div>
             <div class="copy-status" data-copy-status aria-live="polite"></div>
           </div>
         </div>

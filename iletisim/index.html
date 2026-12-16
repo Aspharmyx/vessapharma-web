@@ -150,6 +150,7 @@
         <div class="field-group" style="margin-bottom:0;">
           <label class="field-label" for="c-notes">Proje detayları <span class="field-hint">(opsiyonel)</span></label>
           <textarea class="textarea" id="c-notes" name="notes" placeholder="Hedeflediğiniz aktif içerikler, referans marka veya çıkış tarihini yazabilirsiniz."></textarea>
+          <input class="hp-field" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
         </div>
       </div>
 
@@ -167,8 +168,9 @@
 
           <div class="quote-actions" style="margin-top:20px;">
             <button type="button" class="btn btn-teal btn-lg" data-action="whatsapp">WhatsApp ile Teklif Özeti Gönder</button>
-            <button type="button" class="btn btn-primary" data-action="email">E-posta ile Gönder (info@vessapharma.com)</button>
+            <button type="button" class="btn btn-primary" data-action="email">Teklifi Doğrudan Gönder (info@vessapharma.com)</button>
             <button type="button" class="btn btn-secondary btn-sm" data-action="copy">Özeti Panoya Kopyala</button>
+            <div class="form-feedback" data-form-feedback role="status" aria-live="polite"></div>
             <div class="copy-status" data-copy-status aria-live="polite"></div>
           </div>
         </div>

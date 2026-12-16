@@ -1,9 +1,10 @@
-/* Vessa Pharma — Minimal, dependency-free interactive behavior (TR & EN) */
+/* Vessa Pharma — Interactive UX: Nav, Tabs, Lightbox, Timeline Planner & Quote API (TR & EN) */
 (function () {
   'use strict';
 
   var WA_PHONE = '905324082111';
   var CONTACT_EMAIL = 'info@vessapharma.com';
+  var QUOTE_ENDPOINT = '/api/quote';
   var IS_EN = (document.documentElement.lang || 'tr').toLowerCase().indexOf('en') === 0;
 
   /* 1. Sticky Header Elevation */
@@ -58,7 +59,175 @@
     });
   });
 
-  /* 4. Interactive Quote / Brief Configurator (WhatsApp + Email + Copy) */
+  /* 4. Accessible Certificate Lightbox */
+  var lightboxTriggers = document.querySelectorAll('[data-lightbox]');
+  if (lightboxTriggers.length) {
+    var lb = document.createElement('div');
+    lb.className = 'lightbox-backdrop';
+    lb.setAttribute('role', 'dialog');
+    lb.setAttribute('aria-modal', 'true');
+    lb.setAttribute('aria-hidden', 'true');
+    lb.innerHTML =
+      '<div class="lightbox-dialog">' +
+        '<div class="lightbox-head">' +
+          '<div class="lightbox-head-txt"><strong data-lb-title></strong><span data-lb-meta></span></div>' +
+          '<button type="button" class="lightbox-close" aria-label="' + (IS_EN ? 'Close preview' : 'Önizlemeyi kapat') + '">×</button>' +
+        '</div>' +
+        '<div class="lightbox-body"><img data-lb-img alt=""></div>' +
+      '</div>';
+    document.body.appendChild(lb);
+
+    var lbTitle = lb.querySelector('[data-lb-title]');
+    var lbMeta = lb.querySelector('[data-lb-meta]');
+    var lbImg = lb.querySelector('[data-lb-img]');
+    var lbClose = lb.querySelector('.lightbox-close');
+    var lastFocus = null;
+
+    var closeLb = function () {
+      lb.classList.remove('is-open');
+      lb.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+      if (lastFocus && lastFocus.focus) lastFocus.focus();
+    };
+
+    lightboxTriggers.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        lastFocus = btn;
+        lbImg.src = btn.getAttribute('data-lightbox') || '';
+        lbImg.alt = btn.getAttribute('data-lightbox-title') || '';
+        lbTitle.textContent = btn.getAttribute('data-lightbox-title') || '';
+        lbMeta.textContent = btn.getAttribute('data-lightbox-meta') || '';
+        lb.classList.add('is-open');
+        lb.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+        lbClose.focus();
+      });
+    });
+
+    lbClose.addEventListener('click', closeLb);
+    lb.addEventListener('click', function (e) {
+      if (e.target === lb) closeLb();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && lb.classList.contains('is-open')) closeLb();
+    });
+  }
+
+  /* 5. Interactive Launch Timeline & Readiness Planner */
+  document.querySelectorAll('[data-timeline-calc]').forEach(function (calc) {
+    var st = { model: 'custom', skus: '2-3', qty: '500' };
+
+    var outTime = calc.querySelector('[data-plan="timeline"]');
+    var outVessel = calc.querySelector('[data-plan="vessel"]');
+    var outList = calc.querySelector('[data-plan="checklist"]');
+    var outNote = calc.querySelector('[data-plan="note"]');
+
+    var renderPlan = function () {
+      var weeks = '';
+      var vessel = '';
+      var items = [];
+      var note = '';
+
+      if (st.model === 'white') {
+        weeks = st.skus === '1' ? (IS_EN ? '3 – 4 Weeks' : '3 – 4 Hafta') : (IS_EN ? '4 – 6 Weeks' : '4 – 6 Hafta');
+      } else if (st.model === 'transfer') {
+        weeks = st.skus === '4-6' ? (IS_EN ? '6 – 9 Weeks' : '6 – 9 Hafta') : (IS_EN ? '5 – 7 Weeks' : '5 – 7 Hafta');
+      } else {
+        weeks = st.skus === '1' ? (IS_EN ? '6 – 8 Weeks' : '6 – 8 Hafta') : (st.skus === '2-3' ? (IS_EN ? '7 – 10 Weeks' : '7 – 10 Hafta') : (IS_EN ? '9 – 12 Weeks' : '9 – 12 Hafta'));
+      }
+
+      if (st.qty === '250') {
+        vessel = IS_EN ? '40 L 304L Pilot Kettle' : '40 L 304L Pilot Kazan';
+        note = IS_EN
+          ? '250-unit pilot runs are confirmed during feasibility based on raw material and packaging MOQs (ideal for serums & oils).'
+          : '250 adetlik pilot üretim; seçilen hammadde ve ambalaj minimumlarına göre fizibilite aşamasında netleştirilir (serum ve yağ bazlılar için idealdir).';
+      } else if (st.qty === '500') {
+        vessel = IS_EN ? '40 L / 200 L Jacketed 304L' : '40 L / 200 L Ceketli 304L';
+        note = IS_EN
+          ? '500 units per SKU is our balanced standard launch tier across creams, sunscreens, cleansers and serums.'
+          : 'Ürün başına 500 adet; krem, güneş kremi, temizleyici ve serum dahil tüm gruplarda en dengeli standart başlangıçtır.';
+      } else if (st.qty === '1500') {
+        vessel = IS_EN ? '200 L Homogenizer Vessel' : '200 L Homojenizatörlü Kazan';
+        note = IS_EN
+          ? 'Optimized raw material and packaging carton economics with smooth repeat-order scheduling.'
+          : 'Hammadde ve ambalaj kolisi açısından optimize birim maliyet ve düzenli tekrar sipariş planlaması sağlar.';
+      } else {
+        vessel = IS_EN ? '200 L – 500 L Commercial' : '200 L – 500 L Seri Üretim';
+        note = IS_EN
+          ? 'Full commercial efficiency in 304L jacketed homogenizer tanks with anchor & scraper agitation.'
+          : 'Ceketli, homojenizatörlü, çapa-sıyırıcı karıştırıcılı 304L kazanlarda tam endüstriyel seri üretim verimliliği.';
+      }
+
+      if (IS_EN) {
+        if (st.model === 'custom') items.push('Pharmacist-led custom R&D & lab sample iterations (2–4 weeks)');
+        else if (st.model === 'white') items.push('Ready-to-brand sample evaluation & packaging compatibility check');
+        else items.push('Formula verification & 40 L pilot reproducibility trial');
+        items.push('Accelerated stability, microbiology & preservative efficacy (challenge) testing');
+        items.push('INCI label verification, safety dossier & Batch Manufacturing Record (ISO 22716 GMP)');
+        items.push('Export technical file & Certificate of Analysis (or Turkish ÜTS for domestic sales)');
+      } else {
+        if (st.model === 'custom') items.push('Eczacı liderliğinde özel formül Ar-Ge ve numune onay turları (2–4 hafta)');
+        else if (st.model === 'white') items.push('Hazır formül numune onayı ve ambalaj uyumluluk kontrolü');
+        else items.push('Mevcut reçete doğrulama ve 40 L pilot ölçek tekrarlanabilirlik denemesi');
+        items.push('Stabilite, mikrobiyoloji ve koruyucu etkinlik (challenge) test koordinasyonu');
+        items.push('Ürün Güvenlik Değerlendirmesi (ÜGD), INCI etiket kontrolü ve TİTCK ÜTS bildirimi');
+        items.push('ISO 22716 (GMP) üretim, parti kayıt dosyası, dolum ve satışa hazır teslimat');
+      }
+
+      if (outTime) outTime.textContent = weeks;
+      if (outVessel) outVessel.textContent = vessel;
+      if (outNote) outNote.textContent = note;
+      if (outList) {
+        outList.innerHTML = items.map(function (t) { return '<li>' + t + '</li>'; }).join('');
+      }
+    };
+
+    calc.querySelectorAll('[data-plan-group]').forEach(function (grp) {
+      var key = grp.getAttribute('data-plan-group');
+      grp.querySelectorAll('.chip').forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          st[key] = chip.getAttribute('data-plan-val');
+          grp.querySelectorAll('.chip').forEach(function (c) {
+            var active = c === chip;
+            c.classList.toggle('is-selected', active);
+            c.setAttribute('aria-pressed', String(active));
+          });
+          renderPlan();
+        });
+      });
+    });
+
+    var transferBtn = calc.querySelector('[data-transfer-quote]');
+    if (transferBtn) {
+      transferBtn.addEventListener('click', function (e) {
+        var targetQuote = document.querySelector('[data-quote-builder]');
+        if (!targetQuote) return;
+        e.preventDefault();
+
+        var modelIndex = st.model === 'custom' ? 0 : (st.model === 'white' ? 1 : 2);
+        var qtyIndex = st.qty === '250' ? 0 : (st.qty === '500' ? 1 : (st.qty === '1500' ? 2 : 3));
+
+        var mChips = targetQuote.querySelectorAll('[data-chip-group="model"] .chip');
+        var qChips = targetQuote.querySelectorAll('[data-chip-group="quantity"] .chip');
+        if (mChips[modelIndex]) mChips[modelIndex].click();
+        if (qChips[qtyIndex]) qChips[qtyIndex].click();
+
+        var notesEl = targetQuote.querySelector('[name="notes"]');
+        if (notesEl && !notesEl.value.trim()) {
+          notesEl.value = IS_EN
+            ? ('Planned SKU count: ' + st.skus + ' SKUs (' + (outTime ? outTime.textContent : '') + ' target).')
+            : ('Planlanan ürün sayısı: ' + st.skus + ' SKU (tahmini ' + (outTime ? outTime.textContent : '') + ' takvim).');
+        }
+
+        var sec = targetQuote.closest('section') || targetQuote;
+        sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    }
+
+    renderPlan();
+  });
+
+  /* 6. Interactive Quote / Brief Configurator (WhatsApp + Direct Worker API + mailto fallback + Copy) */
   document.querySelectorAll('[data-quote-builder]').forEach(function (form) {
     var readInitial = function (groupName, multi) {
       var group = form.querySelector('[data-chip-group="' + groupName + '"]');
@@ -81,9 +250,19 @@
     var outQty = form.querySelector('[data-out="quantity"]');
     var outExtras = form.querySelector('[data-out="extras"]');
     var copyStatus = form.querySelector('[data-copy-status]');
+    var feedbackBox = form.querySelector('[data-form-feedback]');
 
     var emptyCatLabel = IS_EN ? 'Not specified' : 'Belirtilmedi';
     var emptyExtrasLabel = IS_EN ? 'Manufacturing only' : 'Sadece üretim';
+
+    var showFeedback = function (msg, kind) {
+      if (!feedbackBox) {
+        if (copyStatus) copyStatus.textContent = msg;
+        return;
+      }
+      feedbackBox.textContent = msg;
+      feedbackBox.className = 'form-feedback is-show ' + (kind === 'ok' ? 'is-ok' : 'is-warn');
+    };
 
     var syncSummary = function () {
       if (outModel) outModel.textContent = state.model || emptyCatLabel;
@@ -122,11 +301,17 @@
       });
     });
 
-    var buildMessage = function () {
-      var name = (form.querySelector('[name="name"]') || {}).value || '';
-      var contact = (form.querySelector('[name="contact"]') || {}).value || '';
-      var notes = (form.querySelector('[name="notes"]') || {}).value || '';
+    var getFields = function () {
+      return {
+        name: ((form.querySelector('[name="name"]') || {}).value || '').trim(),
+        contact: ((form.querySelector('[name="contact"]') || {}).value || '').trim(),
+        notes: ((form.querySelector('[name="notes"]') || {}).value || '').trim(),
+        website: ((form.querySelector('[name="website"]') || {}).value || '').trim()
+      };
+    };
 
+    var buildMessage = function () {
+      var f = getFields();
       var lines = IS_EN
         ? [
             'Hello Vessa Pharma team, I would like to request a quote and initial consultation for cosmetic contract manufacturing:',
@@ -145,9 +330,9 @@
             '• Destek Kapsamı: ' + (state.extras.length ? state.extras.join(', ') : emptyExtrasLabel)
           ];
 
-      if (name.trim()) lines.push((IS_EN ? '• Name / Brand: ' : '• Ad / Marka: ') + name.trim());
-      if (contact.trim()) lines.push((IS_EN ? '• Contact: ' : '• İletişim: ') + contact.trim());
-      if (notes.trim()) lines.push((IS_EN ? '• Project Notes: ' : '• Proje Notu: ') + notes.trim());
+      if (f.name) lines.push((IS_EN ? '• Name / Brand: ' : '• Ad / Marka: ') + f.name);
+      if (f.contact) lines.push((IS_EN ? '• Contact: ' : '• İletişim: ') + f.contact);
+      if (f.notes) lines.push((IS_EN ? '• Project Notes: ' : '• Proje Notu: ') + f.notes);
       lines.push('', IS_EN ? 'Thank you.' : 'Teşekkürler.');
       return lines.join('\n');
     };
@@ -166,10 +351,78 @@
     if (mailBtn) {
       mailBtn.addEventListener('click', function (e) {
         e.preventDefault();
-        var name = (form.querySelector('[name="name"]') || {}).value || (IS_EN ? 'New Project' : 'Yeni Proje');
-        var subject = (IS_EN ? 'Contract Manufacturing Quote Request — ' : 'Fason Üretim Teklif Talebi — ') + name.trim();
-        var body = buildMessage();
-        window.location.href = 'mailto:' + CONTACT_EMAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+        var f = getFields();
+        var contactInput = form.querySelector('[name="contact"]');
+        if (!f.contact) {
+          showFeedback(
+            IS_EN
+              ? 'Please enter your email or phone number so we can reply to your quote request.'
+              : 'Size dönüş yapabilmemiz için lütfen telefon veya e-posta bilginizi yazın.',
+            'warn'
+          );
+          if (contactInput) contactInput.focus();
+          return;
+        }
+
+        var origText = mailBtn.textContent;
+        mailBtn.disabled = true;
+        mailBtn.textContent = IS_EN ? 'Sending...' : 'Gönderiliyor...';
+
+        var payload = {
+          lang: IS_EN ? 'en' : 'tr',
+          model: state.model || emptyCatLabel,
+          categories: state.categories.length ? state.categories.join(', ') : emptyCatLabel,
+          quantity: state.quantity || emptyCatLabel,
+          extras: state.extras.length ? state.extras.join(', ') : emptyExtrasLabel,
+          name: f.name || (IS_EN ? 'Not provided' : 'Belirtilmedi'),
+          contact: f.contact,
+          notes: f.notes,
+          website: f.website,
+          pageUrl: window.location.href
+        };
+
+        var fallbackMailto = function () {
+          var subject = (IS_EN ? 'Contract Manufacturing Quote Request — ' : 'Fason Üretim Teklif Talebi — ') + (f.name || (IS_EN ? 'New Project' : 'Yeni Proje'));
+          var body = buildMessage();
+          showFeedback(
+            IS_EN
+              ? 'Opening your email app — or use the WhatsApp button above for instant delivery.'
+              : 'E-posta uygulamanız açılıyor — isterseniz yukarıdaki WhatsApp butonuyla anında da gönderebilirsiniz.',
+            'warn'
+          );
+          window.location.href = 'mailto:' + CONTACT_EMAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+        };
+
+        if (typeof window.fetch === 'function') {
+          fetch(QUOTE_ENDPOINT, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload)
+          }).then(function (res) {
+            if (!res.ok) throw new Error('HTTP ' + res.status);
+            return res.json();
+          }).then(function (data) {
+            if (data && data.ok) {
+              showFeedback(
+                IS_EN
+                  ? 'Thank you! Your project brief has been sent directly to info@vessapharma.com. We will reply within 1 business day.'
+                  : 'Teşekkürler! Proje özetiniz doğrudan info@vessapharma.com adresine iletildi. 1 iş günü içinde dönüş yapacağız.',
+                'ok'
+              );
+            } else {
+              fallbackMailto();
+            }
+          }).catch(function () {
+            fallbackMailto();
+          }).finally(function () {
+            mailBtn.disabled = false;
+            mailBtn.textContent = origText;
+          });
+        } else {
+          mailBtn.disabled = false;
+          mailBtn.textContent = origText;
+          fallbackMailto();
+        }
       });
     }
 
@@ -198,7 +451,7 @@
     syncSummary();
   });
 
-  /* 5. Progressive Scroll Reveal (eager rootMargin so tall mobile sections never stay hidden) */
+  /* 7. Progressive Scroll Reveal */
   if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     document.documentElement.classList.add('js-ready');
     var io = new IntersectionObserver(function (entries) {

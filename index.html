@@ -644,6 +644,54 @@
         <p>Son kalite kontrol onayının ardından etiketli, lot/SKT kodlu ve satışa hazır ürünleriniz tüm teknik dokümantasyonuyla size teslim edilir.</p>
       </article>
     </div>
+
+    <!-- Interactive Launch Timeline & Readiness Planner -->
+    <div class="planner-shell" data-timeline-calc aria-label="İnteraktif lansman takvimi ve hazırlık planlayıcı">
+      <div class="planner-controls">
+        <div class="eyebrow" style="margin-bottom:12px;">İnteraktif Hazırlık &amp; Takvim Hesaplayıcı</div>
+        <h3 style="font-size:1.35rem;margin-bottom:8px;">Ürününüz kaç haftada rafa çıkar, hangi kazan gerekir?</h3>
+        <p style="font-size:0.92rem;color:var(--muted);margin-bottom:20px;">Proje parametrelerinizi seçin; tahmini lansman sürenizi, uygun kazan ölçeğini ve zorunlu dosya kontrol listenizi anında görün.</p>
+
+        <div class="field-group" style="margin-bottom:16px;">
+          <span class="field-label">Üretim Modeli</span>
+          <div class="chip-group" data-plan-group="model">
+            <button type="button" class="chip is-selected" aria-pressed="true" data-plan-val="custom">Özel Formül (Ar-Ge)</button>
+            <button type="button" class="chip" aria-pressed="false" data-plan-val="white">Hazır Formül (White Label)</button>
+            <button type="button" class="chip" aria-pressed="false" data-plan-val="transfer">Formül Transferi</button>
+          </div>
+        </div>
+
+        <div class="field-group" style="margin-bottom:16px;">
+          <span class="field-label">İlk Lansmandaki Ürün Sayısı (SKU)</span>
+          <div class="chip-group" data-plan-group="skus">
+            <button type="button" class="chip" aria-pressed="false" data-plan-val="1">1 Ürün</button>
+            <button type="button" class="chip is-selected" aria-pressed="true" data-plan-val="2-3">2 – 3 Ürün</button>
+            <button type="button" class="chip" aria-pressed="false" data-plan-val="4-6">4 – 6 Ürün</button>
+          </div>
+        </div>
+
+        <div class="field-group" style="margin-bottom:0;">
+          <span class="field-label">Ürün Başına Hedef Parti Adedi</span>
+          <div class="chip-group" data-plan-group="qty">
+            <button type="button" class="chip" aria-pressed="false" data-plan-val="250">250 (Pilot)</button>
+            <button type="button" class="chip is-selected" aria-pressed="true" data-plan-val="500">500 (Standart)</button>
+            <button type="button" class="chip" aria-pressed="false" data-plan-val="1500">1.500+ (Büyüyen)</button>
+            <button type="button" class="chip" aria-pressed="false" data-plan-val="5000">5.000+ (Seri)</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="planner-result">
+        <div class="summary-title">Tahmini Proje Planınız</div>
+        <div class="planner-kpi-row">
+          <div class="planner-kpi"><span>Tahmini Süre</span><strong data-plan="timeline">7 – 10 Hafta</strong></div>
+          <div class="planner-kpi"><span>Önerilen Kazan</span><strong data-plan="vessel">40 L / 200 L Ceketli 304L</strong></div>
+        </div>
+        <ul class="planner-checklist" data-plan="checklist"></ul>
+        <p data-plan="note" style="font-size:0.82rem;color:var(--muted);margin-bottom:16px;line-height:1.5;"></p>
+        <a href="#iletisim" class="btn btn-primary" style="width:100%;" data-transfer-quote>Bu Planı Teklif Formuna Aktar ↓</a>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -698,6 +746,7 @@
             <span>Belge No: <strong>CGM-26.06.355</strong></span>
             <span>DSR Certification</span>
           </div>
+          <button type="button" class="cert-view-link" data-lightbox="/assets/img/certs/cert-iso-22716-gmp.webp" data-lightbox-title="ISO 22716:2013 — Kozmetik GMP Sertifikası" data-lightbox-meta="Belge No: CGM-26.06.355 · DSR Certification · 24.06.2026 – 23.06.2027">Belgeyi İncele ↗</button>
         </article>
 
         <article class="cert-card">
@@ -708,6 +757,7 @@
             <span>Belge No: <strong>QMS-26.06.355</strong></span>
             <span>DSR Certification · IAF / IAS</span>
           </div>
+          <button type="button" class="cert-view-link" data-lightbox="/assets/img/certs/cert-iso-9001.webp" data-lightbox-title="ISO 9001:2015 — Kalite Yönetim Sistemi" data-lightbox-meta="Belge No: QMS-26.06.355 · DSR Certification (IAF / IAS) · 24.06.2026 – 23.06.2027">Belgeyi İncele ↗</button>
         </article>
 
         <article class="cert-card">
@@ -718,6 +768,7 @@
             <span>Belge No: <strong>M-26.06.355</strong></span>
             <span>DSR Certification</span>
           </div>
+          <button type="button" class="cert-view-link" data-lightbox="/assets/img/certs/cert-iso-10002.webp" data-lightbox-title="ISO 10002:2018 — Müşteri Memnuniyeti Yönetimi" data-lightbox-meta="Belge No: M-26.06.355 · DSR Certification · 24.06.2026 – 23.06.2027">Belgeyi İncele ↗</button>
         </article>
 
         <article class="cert-card">
@@ -728,6 +779,7 @@
             <span>Belge No: <strong>HLL-389-1114</strong></span>
             <span>Eurocert · IHI Alliance</span>
           </div>
+          <button type="button" class="cert-view-link" data-lightbox="/assets/img/certs/cert-halal-smiic.webp" data-lightbox-title="OIC/SMIIC 4:2018 & MS 1500:2019 — Helal Kozmetik Sertifikası" data-lightbox-meta="Belge No: HLL-389-1114 · Eurocert DOOEL (IHI Alliance) · 24.06.2026 – 23.06.2027">Belgeyi İncele ↗</button>
         </article>
       </div>
     </div>
@@ -802,6 +854,7 @@
         <div class="field-group" style="margin-bottom:0;">
           <label class="field-label" for="q-notes">Projenizle ilgili kısa not <span class="field-hint">(opsiyonel)</span></label>
           <textarea class="textarea" id="q-notes" name="notes" placeholder="Aklınızdaki aktifler, hedef lansman tarihi veya referans ürün varsa kısaca yazabilirsiniz."></textarea>
+          <input class="hp-field" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
         </div>
       </div>
 
@@ -823,11 +876,12 @@
               WhatsApp ile Teklif Özeti Gönder
             </button>
             <button type="button" class="btn btn-primary" data-action="email">
-              E-posta ile Gönder (info@vessapharma.com)
+              Teklifi Doğrudan Gönder (info@vessapharma.com)
             </button>
             <button type="button" class="btn btn-secondary btn-sm" data-action="copy">
               Özeti Panoya Kopyala
             </button>
+            <div class="form-feedback" data-form-feedback role="status" aria-live="polite"></div>
             <div class="copy-status" data-copy-status aria-live="polite"></div>
           </div>
         </div>

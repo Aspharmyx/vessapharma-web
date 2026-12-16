@@ -1,0 +1,15 @@
+name = "vessa-quote-worker"
+main = "quote-worker.js"
+compatibility_date = "2026-12-01"
+
+# Cloudflare Email Routing binding (alıcı adres Cloudflare'de doğrulanmış olmalı)
+[[send_email]]
+name = "SEND_EMAIL"
+destination_address = "info@vessapharma.com"
+
+[vars]
+FROM_EMAIL = "noreply@vessapharma.com"
+TO_EMAIL = "info@vessapharma.com"
+
+# Route: Cloudflare Dashboard -> Workers Routes'tan şu yolu bağlayın:
+# https://www.vessapharma.com/api/quote
