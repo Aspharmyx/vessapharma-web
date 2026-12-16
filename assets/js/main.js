@@ -1,9 +1,10 @@
-/* Vessa Pharma — Minimal, dependency-free interactive behavior */
+/* Vessa Pharma — Minimal, dependency-free interactive behavior (TR & EN) */
 (function () {
   'use strict';
 
   var WA_PHONE = '905324082111';
   var CONTACT_EMAIL = 'info@vessapharma.com';
+  var IS_EN = (document.documentElement.lang || 'tr').toLowerCase().indexOf('en') === 0;
 
   /* 1. Sticky Header Elevation */
   var header = document.querySelector('.site-header');
@@ -59,11 +60,20 @@
 
   /* 4. Interactive Quote / Brief Configurator (WhatsApp + Email + Copy) */
   document.querySelectorAll('[data-quote-builder]').forEach(function (form) {
+    var readInitial = function (groupName, multi) {
+      var group = form.querySelector('[data-chip-group="' + groupName + '"]');
+      if (!group) return multi ? [] : '';
+      var selected = Array.prototype.slice.call(group.querySelectorAll('.chip.is-selected')).map(function (c) {
+        return c.getAttribute('data-value') || c.textContent.trim();
+      });
+      return multi ? selected : (selected[0] || '');
+    };
+
     var state = {
-      model: 'Özel Formül Geliştirme (Ar-Ge / Private Label)',
-      categories: ['Serum'],
-      quantity: '500 – 1.000 adet (Standart)',
-      extras: ['ÜTS & Güvenlik Değerlendirmesi']
+      model: readInitial('model', false),
+      categories: readInitial('categories', true),
+      quantity: readInitial('quantity', false),
+      extras: readInitial('extras', true)
     };
 
     var outModel = form.querySelector('[data-out="model"]');
@@ -72,11 +82,14 @@
     var outExtras = form.querySelector('[data-out="extras"]');
     var copyStatus = form.querySelector('[data-copy-status]');
 
+    var emptyCatLabel = IS_EN ? 'Not specified' : 'Belirtilmedi';
+    var emptyExtrasLabel = IS_EN ? 'Manufacturing only' : 'Sadece üretim';
+
     var syncSummary = function () {
-      if (outModel) outModel.textContent = state.model;
-      if (outCats) outCats.textContent = state.categories.length ? state.categories.join(', ') : 'Belirtilmedi';
-      if (outQty) outQty.textContent = state.quantity;
-      if (outExtras) outExtras.textContent = state.extras.length ? state.extras.join(', ') : 'Sadece üretim';
+      if (outModel) outModel.textContent = state.model || emptyCatLabel;
+      if (outCats) outCats.textContent = state.categories.length ? state.categories.join(', ') : emptyCatLabel;
+      if (outQty) outQty.textContent = state.quantity || emptyCatLabel;
+      if (outExtras) outExtras.textContent = state.extras.length ? state.extras.join(', ') : emptyExtrasLabel;
     };
 
     form.querySelectorAll('[data-chip-group]').forEach(function (group) {
@@ -114,18 +127,28 @@
       var contact = (form.querySelector('[name="contact"]') || {}).value || '';
       var notes = (form.querySelector('[name="notes"]') || {}).value || '';
 
-      var lines = [
-        'Merhaba Vessa Pharma ekibi, fason üretim için ön teklif ve görüşme talep ediyorum:',
-        '',
-        '• Üretim Modeli: ' + state.model,
-        '• Ürün Grubu: ' + (state.categories.length ? state.categories.join(', ') : 'Belirtilmedi'),
-        '• Tahmini Parti Adedi: ' + state.quantity,
-        '• Destek Kapsamı: ' + (state.extras.length ? state.extras.join(', ') : 'Sadece üretim')
-      ];
-      if (name.trim()) lines.push('• Ad / Marka: ' + name.trim());
-      if (contact.trim()) lines.push('• İletişim: ' + contact.trim());
-      if (notes.trim()) lines.push('• Proje Notu: ' + notes.trim());
-      lines.push('', 'Teşekkürler.');
+      var lines = IS_EN
+        ? [
+            'Hello Vessa Pharma team, I would like to request a quote and initial consultation for cosmetic contract manufacturing:',
+            '',
+            '• Manufacturing Model: ' + (state.model || emptyCatLabel),
+            '• Product Categories: ' + (state.categories.length ? state.categories.join(', ') : emptyCatLabel),
+            '• Estimated Batch Quantity: ' + (state.quantity || emptyCatLabel),
+            '• Support Scope: ' + (state.extras.length ? state.extras.join(', ') : emptyExtrasLabel)
+          ]
+        : [
+            'Merhaba Vessa Pharma ekibi, fason üretim için ön teklif ve görüşme talep ediyorum:',
+            '',
+            '• Üretim Modeli: ' + (state.model || emptyCatLabel),
+            '• Ürün Grubu: ' + (state.categories.length ? state.categories.join(', ') : emptyCatLabel),
+            '• Tahmini Parti Adedi: ' + (state.quantity || emptyCatLabel),
+            '• Destek Kapsamı: ' + (state.extras.length ? state.extras.join(', ') : emptyExtrasLabel)
+          ];
+
+      if (name.trim()) lines.push((IS_EN ? '• Name / Brand: ' : '• Ad / Marka: ') + name.trim());
+      if (contact.trim()) lines.push((IS_EN ? '• Contact: ' : '• İletişim: ') + contact.trim());
+      if (notes.trim()) lines.push((IS_EN ? '• Project Notes: ' : '• Proje Notu: ') + notes.trim());
+      lines.push('', IS_EN ? 'Thank you.' : 'Teşekkürler.');
       return lines.join('\n');
     };
 
@@ -143,8 +166,8 @@
     if (mailBtn) {
       mailBtn.addEventListener('click', function (e) {
         e.preventDefault();
-        var name = (form.querySelector('[name="name"]') || {}).value || 'Yeni Proje';
-        var subject = 'Fason Üretim Teklif Talebi — ' + name.trim();
+        var name = (form.querySelector('[name="name"]') || {}).value || (IS_EN ? 'New Project' : 'Yeni Proje');
+        var subject = (IS_EN ? 'Contract Manufacturing Quote Request — ' : 'Fason Üretim Teklif Talebi — ') + name.trim();
         var body = buildMessage();
         window.location.href = 'mailto:' + CONTACT_EMAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
       });
@@ -157,11 +180,17 @@
         var msg = buildMessage();
         if (navigator.clipboard && navigator.clipboard.writeText) {
           navigator.clipboard.writeText(msg).then(function () {
-            if (copyStatus) copyStatus.textContent = 'Proje özeti kopyalandı — dilediğiniz kanaldan iletebilirsiniz.';
+            if (copyStatus) {
+              copyStatus.textContent = IS_EN
+                ? 'Project summary copied — you can paste it anywhere.'
+                : 'Proje özeti kopyalandı — dilediğiniz kanaldan iletebilirsiniz.';
+            }
             setTimeout(function () { if (copyStatus) copyStatus.textContent = ''; }, 4000);
           });
-        } else {
-          if (copyStatus) copyStatus.textContent = 'Tarayıcı panoya erişemedi; WhatsApp veya E-posta butonunu kullanabilirsiniz.';
+        } else if (copyStatus) {
+          copyStatus.textContent = IS_EN
+            ? 'Clipboard unavailable; please use the WhatsApp or Email button.'
+            : 'Tarayıcı panoya erişemedi; WhatsApp veya E-posta butonunu kullanabilirsiniz.';
         }
       });
     }
@@ -169,7 +198,7 @@
     syncSummary();
   });
 
-  /* 5. Progressive Scroll Reveal */
+  /* 5. Progressive Scroll Reveal (eager rootMargin so tall mobile sections never stay hidden) */
   if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     document.documentElement.classList.add('js-ready');
     var io = new IntersectionObserver(function (entries) {
@@ -179,7 +208,7 @@
           io.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+    }, { threshold: 0.01, rootMargin: '0px 0px 100px 0px' });
 
     document.querySelectorAll('[data-reveal]').forEach(function (el) {
       io.observe(el);

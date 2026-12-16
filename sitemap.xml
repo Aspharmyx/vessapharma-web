@@ -1,63 +1,163 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.vessapharma.com/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.vessapharma.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.vessapharma.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vessapharma.com/"/>
     <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.vessapharma.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.vessapharma.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.vessapharma.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vessapharma.com/"/>
+    <lastmod>2026-12-16</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://www.vessapharma.com/hizmetler/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.vessapharma.com/hizmetler/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.vessapharma.com/en/services/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vessapharma.com/hizmetler/"/>
     <lastmod>2026-12-16</lastmod>
-    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.vessapharma.com/en/services/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.vessapharma.com/hizmetler/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.vessapharma.com/en/services/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vessapharma.com/hizmetler/"/>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.vessapharma.com/urun-gruplari/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.vessapharma.com/urun-gruplari/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.vessapharma.com/en/product-categories/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vessapharma.com/urun-gruplari/"/>
     <lastmod>2026-12-16</lastmod>
-    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.vessapharma.com/en/product-categories/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.vessapharma.com/urun-gruplari/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.vessapharma.com/en/product-categories/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vessapharma.com/urun-gruplari/"/>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.vessapharma.com/kalite-ve-tesis/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.vessapharma.com/kalite-ve-tesis/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.vessapharma.com/en/quality-and-facility/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vessapharma.com/kalite-ve-tesis/"/>
     <lastmod>2026-12-16</lastmod>
-    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.vessapharma.com/en/quality-and-facility/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.vessapharma.com/kalite-ve-tesis/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.vessapharma.com/en/quality-and-facility/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vessapharma.com/kalite-ve-tesis/"/>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.vessapharma.com/hakkimizda/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.vessapharma.com/hakkimizda/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.vessapharma.com/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vessapharma.com/hakkimizda/"/>
     <lastmod>2026-12-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.vessapharma.com/en/about/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.vessapharma.com/hakkimizda/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.vessapharma.com/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vessapharma.com/hakkimizda/"/>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.vessapharma.com/iletisim/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.vessapharma.com/iletisim/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.vessapharma.com/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vessapharma.com/iletisim/"/>
     <lastmod>2026-12-16</lastmod>
-    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.vessapharma.com/en/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.vessapharma.com/iletisim/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.vessapharma.com/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vessapharma.com/iletisim/"/>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.vessapharma.com/rehber/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.vessapharma.com/rehber/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.vessapharma.com/en/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vessapharma.com/rehber/"/>
     <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.vessapharma.com/en/guides/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.vessapharma.com/rehber/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.vessapharma.com/en/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vessapharma.com/rehber/"/>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.vessapharma.com/rehber/kendi-kozmetik-markani-kurmak/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.vessapharma.com/rehber/kendi-kozmetik-markani-kurmak/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.vessapharma.com/en/guides/launch-a-skincare-brand/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vessapharma.com/rehber/kendi-kozmetik-markani-kurmak/"/>
     <lastmod>2026-12-16</lastmod>
-    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.vessapharma.com/en/guides/launch-a-skincare-brand/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.vessapharma.com/rehber/kendi-kozmetik-markani-kurmak/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.vessapharma.com/en/guides/launch-a-skincare-brand/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vessapharma.com/rehber/kendi-kozmetik-markani-kurmak/"/>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.vessapharma.com/rehber/dusuk-adetli-kozmetik-fason-uretim/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.vessapharma.com/rehber/dusuk-adetli-kozmetik-fason-uretim/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.vessapharma.com/en/guides/low-moq-cosmetic-manufacturing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vessapharma.com/rehber/dusuk-adetli-kozmetik-fason-uretim/"/>
     <lastmod>2026-12-16</lastmod>
-    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.vessapharma.com/en/guides/low-moq-cosmetic-manufacturing/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.vessapharma.com/rehber/dusuk-adetli-kozmetik-fason-uretim/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.vessapharma.com/en/guides/low-moq-cosmetic-manufacturing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vessapharma.com/rehber/dusuk-adetli-kozmetik-fason-uretim/"/>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.vessapharma.com/rehber/kozmetik-uts-kaydi-ve-guvenlik-degerlendirmesi/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.vessapharma.com/rehber/kozmetik-uts-kaydi-ve-guvenlik-degerlendirmesi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.vessapharma.com/en/guides/cosmetic-gmp-stability-and-export-documentation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vessapharma.com/rehber/kozmetik-uts-kaydi-ve-guvenlik-degerlendirmesi/"/>
     <lastmod>2026-12-16</lastmod>
-    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.vessapharma.com/en/guides/cosmetic-gmp-stability-and-export-documentation/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.vessapharma.com/rehber/kozmetik-uts-kaydi-ve-guvenlik-degerlendirmesi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.vessapharma.com/en/guides/cosmetic-gmp-stability-and-export-documentation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.vessapharma.com/rehber/kozmetik-uts-kaydi-ve-guvenlik-degerlendirmesi/"/>
+    <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
 </urlset>
